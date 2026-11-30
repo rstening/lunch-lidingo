@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:47:26Z",
+  "generated_at": "2026-11-30T07:47:27Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -7,134 +7,9 @@
       "url": "https://www.nordrest.se/restaurang/pocket-lidingo/",
       "address": "Lidingö stadshus, Stockholmsvägen 50",
       "lunch_hours": "10:30-14:00",
-      "last_success": "2026-11-29T07:47:26Z",
+      "last_success": "2026-11-30T07:47:27Z",
       "error": null,
       "weeks": [
-        {
-          "year": 2026,
-          "week": 47,
-          "week_known": true,
-          "days": {
-            "1": [
-              {
-                "name": "Frittata, potatis, spenat, lök & ruccolapesto (Laktos, Ägg)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (G) (Gluten, Ägg, Fisk, Skaldjur)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Coq au vin, champinjoner, örtkrossad potatis, dijoinaise & haricot verts (Ägg, Svaveldioxid och Sulfit)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "2": [
-              {
-                "name": "Teriyakirostad palsternacka, wasabikräm, grönsaksris, persilja (Ägg)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (G) (Gluten, Ägg, Fisk, Skaldjur)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Chorizo, gurkmajonnäs, rostad lök, paprikastekt potatis (Ägg, Fläsk)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Idag bjuder vi på Pockets äppelpaj & vaniljsås (Gluten, Laktos)",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "3": [
-              {
-                "name": "Grillad spetskål, bakad tomat, bulgursallad, tahinidressing & fetaost (Gluten, Laktos, Sesam)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (G) (Gluten, Ägg, Fisk, Skaldjur)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pannbiff, löksky, kokt potatis, saltgurka, lingon (Gluten, Laktos, Ägg, Soja, Nötkött)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "4": [
-              {
-                "name": "Vegetarisk Chili sin carne, ris, avokadokräm, nachochips, picklad lök (Ägg, Soja, Baljväxter)",
-                "price": 135,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Honungs rostad kycklingklubba, kokosmjölk, curry, grönsaker, örtris (Fågel)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "5": [
-              {
-                "name": "Thailändska chilifärsbollar, (vegetariska, smaksatta med mynta, chili & citron) krämig kokossås, kimchi samt chili- och sesamfrön, ris (Ägg, Soja, Sesam)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Fläskkarré, rotfruktsstomp, karamelliserad lök., choronsås, ruccola (Ägg, Fläsk)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Idag bjuder vi på Vaniljglass, med hemkokt jordgubbssås, strössel (Laktos)",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ]
-          },
-          "notes": "I lunchen ingår salladsbuffé, pockets bakade bröd, kaffe och något gott bakefter",
-          "extras": [
-            "Pensionärspris 120 kr."
-          ]
-        },
         {
           "year": 2026,
           "week": 48,
@@ -384,7 +259,7 @@
               }
             ]
           },
-          "notes": "I lunchen ingår pockets hembakade bröd, salladsbuffe, kaffe och något sött bakefter",
+          "notes": "I lunchen ingår pockets hembakade bröd, salladsbuffé, kaffe och något sött bakefter",
           "extras": [
             "Pensionärspris 120 kr."
           ]
@@ -397,136 +272,9 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2026-11-29T07:47:26Z",
+      "last_success": "2026-11-30T07:47:27Z",
       "error": null,
       "weeks": [
-        {
-          "year": 2026,
-          "week": 47,
-          "week_known": true,
-          "days": {
-            "1": [
-              {
-                "name": "Parmesankyckling med smör-& chilislungad broccoli & örtstompad potatis G,L",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Fiskgratäng på kolja och lax, skaldjurssås, fänkål & potatispuré L",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Ädelost-& broccolipaj med sallad, rostade betor & citruscrème GLÄ",
-                "price": 160,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ],
-            "2": [
-              {
-                "name": "Pluma med bulgursallad, mojo rojo och sauterad zucchini G",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pocherad kapkummel med ärtpuré, rostad rödlök, cocktailtomat och potatisstomp L",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Ädelost-& broccolipaj med sallad, rostade betor & citruscrème GLÄ",
-                "price": 160,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ],
-            "3": [
-              {
-                "name": "Pannbiff med skysås, pressgurka, lingon och kokt potatis G,L,Ä",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Halstrad tonfisk med sojaglaze, kimchimajonnäs, chilibakad kål och ris G,Ä",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Ädelost-& broccolipaj med sallad, rostade betor & citruscrème GLÄ",
-                "price": 160,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ],
-            "4": [
-              {
-                "name": "Helstekt biff med rödvinssås, ört-& vitlökssmör, haricot verts & rostad potatis L",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Stekt strömming med brynt smör, rårörda lingon, citron & potatispuré G,L",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Ärtsoppa med pannkakor, sylt & grädde G,L,Ä",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Ädelost-& broccolipaj med sallad, rostade betor & citruscrème GLÄ",
-                "price": 160,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ],
-            "5": [
-              {
-                "name": "Boeuf bourguignon med rökt sidfläsk, svamp & potatispuré L",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Rödtunga med sandefjordsås, smörkokta primörer och kokt potatis L",
-                "price": 160,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Ädelost-& broccolipaj med sallad, rostade betor & citruscrème GLÄ",
-                "price": 160,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ]
-          },
-          "notes": "I lunchen ingår alltid salladsbuffé, bubbelvatten, kaffe/té och kaka. Dagens lunch kostar 145 :- mellan 10.00-11:00, 160: - mellan 11.00-14.00. 1/2 portion 120:- med lunchkortet 145:- mellan 10-14 (L) = rätten innehåller laktos, (G) = rätten innehåller gluten",
-          "extras": [
-            "145 kr 10:00-11:00, 160 kr 11:00-14:00."
-          ]
-        },
         {
           "year": 2026,
           "week": 48,
@@ -898,7 +646,7 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2026-11-29T07:47:26Z",
+      "last_success": "2026-11-30T07:47:27Z",
       "error": null,
       "weeks": [
         {
@@ -1124,124 +872,9 @@
       "url": "https://ronneberga.se/restaurang/lunchmeny/",
       "address": "Rönnebergavägen 1",
       "lunch_hours": "11:30-13:00",
-      "last_success": "2026-11-29T07:47:26Z",
+      "last_success": "2026-11-30T07:47:27Z",
       "error": null,
       "weeks": [
-        {
-          "year": 2026,
-          "week": 47,
-          "week_known": true,
-          "days": {
-            "1": [
-              {
-                "name": "Ugnsbakad kyckling med örtvelouté, smörade morötter & ris",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Vegetarisk paj",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "2": [
-              {
-                "name": "Fish´n Chips med curryremoulad & mushy peas",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Vegetarisk moussaka",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "3": [
-              {
-                "name": "Köttfärslimpa med gräddsås, gröna ärtor, rårörda lingon & potatispuré",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Bönbiffar med tillbehör",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "4": [
-              {
-                "name": "Högrevschili med avocadoröra, crèmefraiche, nachochips & ris",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Bönchili med avocadoröra, crèmefraiche, nachochips & ris",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pannkakor",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "5": [
-              {
-                "name": "Grillsäsongen är över, men fredagslunchen fortsätter med nya överraskningar",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Fredagsschnitzel på fläsk med sardelsmör, stektpotatis & något juligt",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Vegetarisk Aubergine schnizel",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ]
-          },
-          "notes": "Lunchens öppettider 11:30-13:00",
-          "extras": []
-        },
         {
           "year": 2026,
           "week": 48,
@@ -1456,44 +1089,9 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2026-11-29T07:47:26Z",
+      "last_success": "2026-11-30T07:47:27Z",
       "error": null,
       "weeks": [
-        {
-          "year": 2026,
-          "week": 47,
-          "week_known": true,
-          "days": {
-            "5": [
-              {
-                "name": "Biff med Pommes och bea",
-                "price": 149,
-                "tags": [
-                  "kött"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Halstrad Rödingfile med citronsås och kokt potatis",
-                "price": 149,
-                "tags": [
-                  "fisk"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Pasta pesto med mozzarella och tomat",
-                "price": 139,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ]
-          },
-          "notes": "",
-          "extras": []
-        },
         {
           "year": 2026,
           "week": 48,
