@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:47:33Z",
+  "generated_at": "2026-12-07T07:47:27Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -399,29 +399,29 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2026-12-06T07:47:33Z",
+      "last_success": "2026-12-07T07:47:27Z",
       "error": null,
       "weeks": [
         {
           "year": 2026,
-          "week": 48,
+          "week": 49,
           "week_known": true,
           "days": {
             "1": [
               {
-                "name": "Kycklingklubbfile med äppelcidersky, rostad morot och potatisstomp L",
+                "name": "Marry me chicken med soltorkade tomater, spenat, parmesan och ris L",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Lubbfile med äggsås, räkor och kokt potatis LÄ",
+                "name": "Pocherad sejfilé med vitvinssås, smörkokta primörer och potatisstomp L",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Blomkål- och broccolibiffar med ärtcreme och sallad med soltorkade tomater LÄ",
+                "name": "Potatis- och purjolöksoppa med citruscreme och osttoast GL",
                 "price": 160,
                 "tags": [
                   "veg"
@@ -431,19 +431,19 @@
             ],
             "2": [
               {
-                "name": "Anka med blomkåls- och potatispure, gräddsås och brysselkål L",
+                "name": "Fläsksida black orange med dressad glasnudelsallad, koriander, salladslök G",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Laxfilé med kall romsås, dillslungad potatis och grönkålskrisp LÄ",
+                "name": "Västerbottensostgratinerad flundra med brysselkål och krossad potatis L",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Blomkål- och broccolibiffar med ärtcreme och sallad med soltorkade tomater LÄ",
+                "name": "Potatis- och purjolöksoppa med citruscreme och osttoast GL",
                 "price": 160,
                 "tags": [
                   "veg"
@@ -453,19 +453,19 @@
             ],
             "3": [
               {
-                "name": "Iberico belotta fläsksida med bbq-sås, majs och rostade rotfrukter G",
+                "name": "Confiterade anklår med apelsinsky, spetskål och rostad blomkålspuré L",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Fiskqueneller med smörad räksås, rostad blomkål och krossad potatis GLÄ",
+                "name": "Stekt kolja grenoble med rödbetor, kapris och kokt potatis GL",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Blomkål- och broccolibiffar med ärtcreme och sallad med soltorkade tomater LÄ",
+                "name": "Potatis- och purjolöksoppa med citruscreme och osttoast GL",
                 "price": 160,
                 "tags": [
                   "veg"
@@ -475,13 +475,13 @@
             ],
             "4": [
               {
-                "name": "Lammfärsjärpar med tsatsiki, couscoussallad och rostad rödlök GLÄ",
+                "name": "Grekiska färsbiffar med fetaost och rödlök, tsatsiki, rostad potatis och grillad paprika GLÄ",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Stekt sejfilé med dansk remouladsås, sockerärtor och kokt potatis GÄ",
+                "name": "Operaströmming med brynt smör, dill och potatispuré GL",
                 "price": 160,
                 "tags": [],
                 "price_to": null
@@ -493,7 +493,7 @@
                 "price_to": null
               },
               {
-                "name": "Blomkål- och broccolibiffar med ärtcreme och sallad med soltorkade tomater LÄ",
+                "name": "Potatis- och purjolöksoppa med citruscreme och osttoast GL",
                 "price": 160,
                 "tags": [
                   "veg"
@@ -503,19 +503,19 @@
             ],
             "5": [
               {
-                "name": "Wallenbergare med skirat smör, rårörda lingon, gröna ärtor och potatispuréGLÄ",
+                "name": "Schnitzel med anjovis- och kaprissmör, rödvinssås, gröna ärtor och klyftpotatis GLÄ",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Stekt gösfilé med vitvinssås, smörkokt broccoli, rädisor och kokt potatis GL",
+                "name": "Rödtunga med sandefjordsås, dillpicklad gurka, och kokt potatis L",
                 "price": 160,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Blomkål- och broccolibiffar med ärtcreme och sallad med soltorkade tomater LÄ",
+                "name": "Potatis- och purjolöksoppa med citruscreme och osttoast GL",
                 "price": 160,
                 "tags": [
                   "veg"
@@ -531,7 +531,7 @@
         },
         {
           "year": 2026,
-          "week": 49,
+          "week": 50,
           "week_known": true,
           "days": {
             "1": [
@@ -773,7 +773,7 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2026-12-06T07:47:33Z",
+      "last_success": "2026-12-07T07:47:27Z",
       "error": null,
       "weeks": [
         {
@@ -999,118 +999,9 @@
       "url": "https://ronneberga.se/restaurang/lunchmeny/",
       "address": "Rönnebergavägen 1",
       "lunch_hours": "11:30-13:00",
-      "last_success": "2026-12-06T07:47:33Z",
+      "last_success": "2026-12-07T07:47:27Z",
       "error": null,
       "weeks": [
-        {
-          "year": 2026,
-          "week": 48,
-          "week_known": true,
-          "days": {
-            "1": [
-              {
-                "name": "Krispig friterad kyckling med ris, chilimajonnäs och krossad gurksallad.",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Linsbolognese serveras med pasta",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "2": [
-              {
-                "name": "Fisk- och skaldjursgryta med smak av tomat och saffran, serveras med kokt potatis, basilikaaioli och vitlöksbröd.",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Vegetarisk pizza",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "3": [
-              {
-                "name": "Biff a la Lindström med ansjovis- och kaprissmör. stekt potatis och skysås",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Wok med tofu",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "4": [
-              {
-                "name": "Plommonspäckad fläskkarré med gräddsås, kokt potatis och äppelmos",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pannoumi paneer",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Dagens soppa",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Pannkakor",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "5": [
-              {
-                "name": "Fredagsschnitzel på kyckling & något juligt",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              },
-              {
-                "name": "Vegetarisk schnizel",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ]
-          },
-          "notes": "Lunchens öppettider 11:30-13:00",
-          "extras": []
-        },
         {
           "year": 2026,
           "week": 49,
@@ -1325,44 +1216,9 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2026-12-06T07:47:33Z",
+      "last_success": "2026-12-07T07:47:27Z",
       "error": null,
       "weeks": [
-        {
-          "year": 2026,
-          "week": 48,
-          "week_known": true,
-          "days": {
-            "5": [
-              {
-                "name": "Biff med pommes och bea",
-                "price": 149,
-                "tags": [
-                  "kött"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Ugnsbakad röding serveras med citronsås och kokt potatis",
-                "price": 149,
-                "tags": [
-                  "fisk"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Pasta pesto med mozzarella och tomat",
-                "price": 139,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ]
-          },
-          "notes": "",
-          "extras": []
-        },
         {
           "year": 2026,
           "week": 49,
