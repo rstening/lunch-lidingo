@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:47:39Z",
+  "generated_at": "2026-12-10T09:23:24Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -7,7 +7,7 @@
       "url": "https://www.nordrest.se/restaurang/pocket-lidingo/",
       "address": "Lidingö stadshus, Stockholmsvägen 50",
       "lunch_hours": "10:30-14:00",
-      "last_success": "2026-12-10T07:47:39Z",
+      "last_success": "2026-12-10T09:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -263,6 +263,133 @@
           "extras": [
             "Pensionärspris 120 kr."
           ]
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "week_known": true,
+          "days": {
+            "1": [
+              {
+                "name": "Bakad sötpotatis, avocado, ost, picklad rödlök, majs, salsasås (Laktos)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Kyckling tikka masala, ris, gurkraita, koriander, krispig isbergssallad (Laktos, Fågel)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "2": [
+              {
+                "name": "Rostade rödbetor, gratinerad chevré, rostade valnötter, honung, ruccola (Laktos, Nötter)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Pockets Wallenbergare, brynt smör, potatismos, ärtor & lingon (Laktos, Ägg, Nötkött)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Idag bjuder vi på Pockets äppelpaj & vaniljsås (Gluten, Laktos)",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "3": [
+              {
+                "name": "Blomkål & broccoligratäng, ädelost, rostad potatis, sallad på päron, hasselnötter, honungsdressing (Laktos, Nötter)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Pockets pytt i panna, 64 graders ägg, senapsdijonaise, rödbetor (Ägg, Fläsk)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "4": [
+              {
+                "name": "Vegetarisk ärtsoppa, pannkakor, hemkokt jordgubbssylt, kolasås & grädde (Gluten, Laktos, Ägg, Baljväxter)",
+                "price": 135,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Nattbakad kotlettrad, stekt potatis, bearnaisesås, smör & honungsglacerade morötter med chili & timjan (Laktos, Ägg, Fläsk)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "5": [
+              {
+                "name": "Vegetarisk broccolibiffar, rostad sötpotatis, tzatziki, ruccola (Gluten, Laktos)",
+                "price": 135,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Lasagne, parmesankräm, vitlöksbröd, babyspenat (Gluten, Laktos, Ägg)",
+                "price": 135,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Idag bjuder vi på Pockets äppelpaj & vaniljsås (Gluten, Laktos)",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              }
+            ]
+          },
+          "notes": "I lunchen ingår pockets hembakade bröd, salladsbuffé, kaffe och något sött bakefter",
+          "extras": [
+            "Pensionärspris 120 kr."
+          ]
         }
       ]
     },
@@ -272,7 +399,7 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2026-12-10T07:47:39Z",
+      "last_success": "2026-12-10T09:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -646,7 +773,7 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2026-12-10T07:47:39Z",
+      "last_success": "2026-12-10T09:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -872,7 +999,7 @@
       "url": "https://ronneberga.se/restaurang/lunchmeny/",
       "address": "Rönnebergavägen 1",
       "lunch_hours": "11:30-13:00",
-      "last_success": "2026-12-10T07:47:39Z",
+      "last_success": "2026-12-10T09:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -1089,7 +1216,7 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2026-12-10T07:47:39Z",
+      "last_success": "2026-12-10T09:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -1116,32 +1243,6 @@
               },
               {
                 "name": "Pasta pesto med mozzarella och tomat",
-                "price": 139,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              }
-            ],
-            "4": [
-              {
-                "name": "Stekt fläskkarré serveras med löksås och rostad potatis",
-                "price": 139,
-                "tags": [
-                  "kött"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Ugnsbakad röding serveras med vitvinssås och kokt potatis",
-                "price": 149,
-                "tags": [
-                  "fisk"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Chèvresallad eller Halloumisallad",
                 "price": 139,
                 "tags": [
                   "veg"
@@ -1229,6 +1330,32 @@
               },
               {
                 "name": "Pasta pesto med mozzarella och tomat",
+                "price": 139,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              }
+            ],
+            "4": [
+              {
+                "name": "Skomakarlåda biff med baconsky och mos",
+                "price": 139,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Stekt röding serveras med vitvinssås och kokt potatis",
+                "price": 149,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Chèvresallad eller Halloumisallad",
                 "price": 139,
                 "tags": [
                   "veg"
