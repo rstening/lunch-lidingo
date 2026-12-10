@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:23:24Z",
+  "generated_at": "2026-12-10T11:23:24Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -7,7 +7,7 @@
       "url": "https://www.nordrest.se/restaurang/pocket-lidingo/",
       "address": "Lidingö stadshus, Stockholmsvägen 50",
       "lunch_hours": "10:30-14:00",
-      "last_success": "2026-12-10T09:23:24Z",
+      "last_success": "2026-12-10T11:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -399,7 +399,7 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2026-12-10T09:23:24Z",
+      "last_success": "2026-12-10T11:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -773,7 +773,7 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2026-12-10T09:23:24Z",
+      "last_success": "2026-12-10T11:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -999,7 +999,7 @@
       "url": "https://ronneberga.se/restaurang/lunchmeny/",
       "address": "Rönnebergavägen 1",
       "lunch_hours": "11:30-13:00",
-      "last_success": "2026-12-10T09:23:24Z",
+      "last_success": "2026-12-10T11:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -1216,7 +1216,7 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2026-12-10T09:23:24Z",
+      "last_success": "2026-12-10T11:23:24Z",
       "error": null,
       "weeks": [
         {
@@ -1339,7 +1339,7 @@
             ],
             "4": [
               {
-                "name": "Skomakarlåda biff med baconsky och mos",
+                "name": "Skomakarlåda",
                 "price": 139,
                 "tags": [
                   "kött"
@@ -1347,7 +1347,7 @@
                 "price_to": null
               },
               {
-                "name": "Stekt röding serveras med vitvinssås och kokt potatis",
+                "name": "Röding med vitvinssås och kokt potatis",
                 "price": 149,
                 "tags": [
                   "fisk"
