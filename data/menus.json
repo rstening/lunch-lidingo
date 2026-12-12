@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:23:25Z",
+  "generated_at": "2026-12-12T07:47:34Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -7,7 +7,7 @@
       "url": "https://www.nordrest.se/restaurang/pocket-lidingo/",
       "address": "Lidingö stadshus, Stockholmsvägen 50",
       "lunch_hours": "10:30-14:00",
-      "last_success": "2026-12-11T11:23:25Z",
+      "last_success": "2026-12-12T07:47:34Z",
       "error": null,
       "weeks": [
         {
@@ -399,7 +399,7 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2026-12-11T11:23:25Z",
+      "last_success": "2026-12-12T07:47:34Z",
       "error": null,
       "weeks": [
         {
@@ -773,7 +773,7 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2026-12-11T11:23:25Z",
+      "last_success": "2026-12-12T07:47:34Z",
       "error": null,
       "weeks": [
         {
@@ -999,7 +999,7 @@
       "url": "https://ronneberga.se/restaurang/lunchmeny/",
       "address": "Rönnebergavägen 1",
       "lunch_hours": "11:30-13:00",
-      "last_success": "2026-12-11T11:23:25Z",
+      "last_success": "2026-12-12T07:47:34Z",
       "error": null,
       "weeks": [
         {
@@ -1207,6 +1207,91 @@
           },
           "notes": "Lunchens öppettider 11:30-13:00",
           "extras": []
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "week_known": true,
+          "days": {
+            "1": [
+              {
+                "name": "Ugnsbakad kyckling med örtveloté, smörade morötter samt ris",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Vegetarisk paj",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Dagens soppa",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "2": [
+              {
+                "name": "Fish and chips med curryremoulad samt mushy peas",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Vegetarisk moussaka",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Dagens soppa",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "3": [
+              {
+                "name": "Köttfärslimpa med gräddsås, gröna ärtor, rårörda lingon samt potatispuré",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Bönbiffar med tillbehör",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              },
+              {
+                "name": "Dagens soppa",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "4": [
+              {
+                "name": "Rönnebergas Tabberas",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              }
+            ],
+            "5": [
+              {
+                "name": "Abonnerat",
+                "price": null,
+                "tags": [],
+                "price_to": null
+              }
+            ]
+          },
+          "notes": "Lunchens öppettider 11:30-13:00",
+          "extras": []
         }
       ]
     },
@@ -1216,7 +1301,7 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2026-12-11T11:23:25Z",
+      "last_success": "2026-12-12T07:47:34Z",
       "error": null,
       "weeks": [
         {
