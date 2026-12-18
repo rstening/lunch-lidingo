@@ -10,16 +10,23 @@ from urllib.parse import urljoin
 import pdfplumber
 
 from scraper.model import Dish, ParseError, WeekMenu
+from scraper.weeks import year_for_week
 
 LABELS = {"kött", "fisk", "veg", "soppa"}
-PDF_RE = re.compile(r'href="([^"]*Lunch-v(\d{1,2})-(\d{4})\.pdf[^"]*)"', re.I)
+# "185 kr", "185kr" or "185:-".
+PRICE_RE = re.compile(r"\s*(\d+)\s*(?:kr\b|:-)", re.I)
+# "Lunch-v49-2026.pdf", and since December 2026 also "Lunch-v50.pdf" without a year.
+PDF_RE = re.compile(r'href="([^"]*Lunch-v(\d{1,2})(?:-(\d{4}))?\.pdf[^"]*)"', re.I)
 
 
-def find_pdf_links(html: str, base_url: str) -> List[Tuple[int, int, str]]:
+def find_pdf_links(html: str, base_url: str, today: date) -> List[Tuple[int, int, str]]:
     found = {}
     for m in PDF_RE.finditer(html):
         url = urljoin(base_url, htmlmod.unescape(m.group(1)))
-        week, year = int(m.group(2)), int(m.group(3))
+        week = int(m.group(2))
+        if not 1 <= week <= 53:
+            continue
+        year = int(m.group(3)) if m.group(3) else year_for_week(week, today)
         found[(year, week)] = url
     return [(y, w, found[(y, w)]) for (y, w) in sorted(found)]
 
@@ -77,16 +84,23 @@ def parse_pdf(pdf: bytes) -> Tuple[List[Dish], str]:
             blocks.append(current)
 
     dishes = []
+    shared_price = None
     for b in blocks:
         text = " ".join(b["lines"])
-        pm = re.search(r"(\d+)\s*kr", text)
+        pm = PRICE_RE.search(text)
         price = int(pm.group(1)) if pm else None
-        name = re.sub(r"\s*\d+\s*kr\b", "", text).strip()
+        name = PRICE_RE.sub("", text).strip()
+        if not name:
+            # A price on a line of its own ("185:-") applies to every dish.
+            shared_price = price if shared_price is None else shared_price
+            continue
         tag = next((lab for lab, w in labels
                     if (w["x0"] >= width / 2) == bool(b["col"])
                     and b["top"] - 30 <= w["top"] <= b["bottom"] + 30), None)
-        if name:
-            dishes.append(Dish(name=name, price=price, tags=[tag] if tag else []))
+        dishes.append(Dish(name=name, price=price, tags=[tag] if tag else []))
+    for d in dishes:
+        if d.price is None:
+            d.price = shared_price
     if not dishes:
         raise ParseError("Bibliothek: hittade inga rätter i PDF")
     tagged = sum(1 for d in dishes if d.tags)
@@ -107,7 +121,7 @@ def _friday_special(pdf: bytes) -> Optional[Dish]:
 
 
 def read(get: Callable, url: str, today: date) -> List[WeekMenu]:
-    links = find_pdf_links(get(url).decode("utf-8", errors="replace"), url)
+    links = find_pdf_links(get(url).decode("utf-8", errors="replace"), url, today)
     if not links:
         raise ParseError("Bibliothek: hittade inga lunch-PDF:er")
     weeks = []

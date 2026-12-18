@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:23:45Z",
+  "generated_at": "2026-12-18T12:31:15Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -7,7 +7,7 @@
       "url": "https://www.nordrest.se/restaurang/pocket-lidingo/",
       "address": "Lidingö stadshus, Stockholmsvägen 50",
       "lunch_hours": "10:30-14:00",
-      "last_success": "2026-12-18T11:23:45Z",
+      "last_success": "2026-12-18T12:30:40Z",
       "error": null,
       "weeks": [
         {
@@ -150,7 +150,7 @@
                 "price_to": null
               },
               {
-                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
+                "name": "Pockets Bouillabaisse Slut, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
                 "price": 135,
                 "tags": [],
                 "price_to": null
@@ -232,27 +232,13 @@
             ],
             "5": [
               {
-                "name": "Vegetarisk broccolibiffar, rostad sötpotatis, tzatziki, ruccola (Gluten, Laktos)",
-                "price": 135,
-                "tags": [
-                  "veg"
-                ],
-                "price_to": null
-              },
-              {
-                "name": "Pockets Bouillabaisse, räkor, crabfish, citron, krutonger & aioli (Gluten, Ägg, Fisk, Skaldjur)",
-                "price": 135,
-                "tags": [],
-                "price_to": null
-              },
-              {
                 "name": "Idag bjuder vi på Pockets äppelpaj & vaniljsås (Gluten, Laktos)",
                 "price": null,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Tagliatelle med köttfärssås, (paprika, morot,lök, selleri, purjolök, rödvin), toppad parmesankräm, soltorkade tomater & ruccola, vitlöksbröd (Gluten, Laktos, Selleri, Svaveldioxid och Sulfit, Nötkött)",
+                "name": "Tagliatelle med köttfärssås Slut, (paprika, morot,lök, selleri, purjolök, rödvin), toppad parmesankräm, soltorkade tomater & ruccola, vitlöksbröd (Gluten, Laktos, Selleri, Svaveldioxid och Sulfit, Nötkött)",
                 "price": 135,
                 "tags": [],
                 "price_to": null
@@ -457,7 +443,7 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2026-12-18T11:23:45Z",
+      "last_success": "2026-12-18T12:30:40Z",
       "error": null,
       "weeks": [
         {
@@ -722,99 +708,50 @@
       "url": "https://firren.org/bistro/",
       "address": "Friggavägen 18",
       "lunch_hours": "11:00-14:00",
-      "last_success": "2026-10-15T10:23:24Z",
-      "error": "ParseError: Firren: hittade inga rätter",
+      "last_success": "2026-12-18T12:30:40Z",
+      "error": null,
       "weeks": [
         {
           "year": 2026,
-          "week": 41,
+          "week": 51,
           "week_known": true,
           "days": {
             "1": [
               {
-                "name": "Laxfjäril med trattkantarellsås och kokt potatis",
-                "price": null,
+                "name": "Coq au vin (tupp i vin) med syltlök, bacon och pilaffris",
+                "price": 160,
                 "tags": [],
                 "price_to": null
               }
             ],
             "2": [
               {
-                "name": "Fiskgratäng med skaldjurssås och västerbottenost samt potatispuré",
-                "price": null,
+                "name": "Varm inkokt lax med dillsås, pressgurka och kokt potatis",
+                "price": 160,
                 "tags": [],
                 "price_to": null
               }
             ],
             "3": [
               {
-                "name": "Stekt fläsk eller stekt salt sill med löksås och kokt potatis",
-                "price": null,
+                "name": "Pytt Bellman med rödbetor och persilja",
+                "price": 160,
                 "tags": [],
                 "price_to": null
               }
             ],
             "4": [
               {
-                "name": "Ankbröst med äpple och grönpepparsås samt pomme rösti",
-                "price": null,
+                "name": "Havets wallenbergare med gröna ärtor och potatispuré",
+                "price": 160,
                 "tags": [],
                 "price_to": null
               }
             ],
             "5": [
               {
-                "name": "Havets wallenbergare med räkor, ärtor och kokt potatis",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ]
-          },
-          "notes": "",
-          "extras": []
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "week_known": true,
-          "days": {
-            "1": [
-              {
-                "name": "Kålpudding med gräddsås och lingon samt kokt potatis.",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "2": [
-              {
-                "name": "Kokt torsk med krondillssås och potatismos",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "3": [
-              {
-                "name": "Pepparrotskött på mor Anitas vis med morot och kokt potatis",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "4": [
-              {
-                "name": "Rimmad lax med dillstuvad potatis och citron",
-                "price": null,
-                "tags": [],
-                "price_to": null
-              }
-            ],
-            "5": [
-              {
-                "name": "Scampi Indiana med grönsaksris",
-                "price": null,
+                "name": "Boeuf bourguignon med potatismos",
+                "price": 160,
                 "tags": [],
                 "price_to": null
               }
@@ -831,9 +768,380 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2026-12-18T11:23:45Z",
+      "last_success": "2026-12-18T12:31:15Z",
       "error": null,
-      "weeks": []
+      "weeks": [
+        {
+          "year": 2026,
+          "week": 50,
+          "week_known": true,
+          "days": {
+            "1": [
+              {
+                "name": "Viltfärsbiff rostad potatis, saltgurka, svart vinbärsgelé & svampsås",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Tryffelpasta svamp,rostad mandel & machesallad",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Fisksoppa saffran, kokt potatis, inkokt fänkål, blåmusslor & aioli",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Morotssoppa chili & ingefära, vispad smetana",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "2": [
+              {
+                "name": "Viltfärsbiff rostad potatis, saltgurka, svart vinbärsgelé & svampsås",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Tryffelpasta svamp,rostad mandel & machesallad",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Fisksoppa saffran, kokt potatis, inkokt fänkål, blåmusslor & aioli",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Morotssoppa chili & ingefära, vispad smetana",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "3": [
+              {
+                "name": "Viltfärsbiff rostad potatis, saltgurka, svart vinbärsgelé & svampsås",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Tryffelpasta svamp,rostad mandel & machesallad",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Fisksoppa saffran, kokt potatis, inkokt fänkål, blåmusslor & aioli",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Morotssoppa chili & ingefära, vispad smetana",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "4": [
+              {
+                "name": "Viltfärsbiff rostad potatis, saltgurka, svart vinbärsgelé & svampsås",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Tryffelpasta svamp,rostad mandel & machesallad",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Fisksoppa saffran, kokt potatis, inkokt fänkål, blåmusslor & aioli",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Morotssoppa chili & ingefära, vispad smetana",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "5": [
+              {
+                "name": "Viltfärsbiff rostad potatis, saltgurka, svart vinbärsgelé & svampsås",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Tryffelpasta svamp,rostad mandel & machesallad",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Fisksoppa saffran, kokt potatis, inkokt fänkål, blåmusslor & aioli",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Morotssoppa chili & ingefära, vispad smetana",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Steak minute pommes frites och bearnaisesås",
+                "price": 245,
+                "tags": [],
+                "price_to": null
+              }
+            ]
+          },
+          "notes": "Ink sallad, hembakat bröd, kaffe och hembakad kaka",
+          "extras": []
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "week_known": true,
+          "days": {
+            "1": [
+              {
+                "name": "Wallenbergare potatispuré, rårörda lingon, gröna ärtor & brynt smör",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Pasta tortiglioni tomatsås & burrata",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Gravad lax dillstuvad potatis, hovmästarsås & citron",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Rotsellerisoppa bakat ägg & jordärtskockschips",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "2": [
+              {
+                "name": "Wallenbergare potatispuré, rårörda lingon, gröna ärtor & brynt smör",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Pasta tortiglioni tomatsås & burrata",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Gravad lax dillstuvad potatis, hovmästarsås & citron",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Rotsellerisoppa bakat ägg & jordärtskockschips",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "3": [
+              {
+                "name": "Wallenbergare potatispuré, rårörda lingon, gröna ärtor & brynt smör",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Pasta tortiglioni tomatsås & burrata",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Gravad lax dillstuvad potatis, hovmästarsås & citron",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Rotsellerisoppa bakat ägg & jordärtskockschips",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "4": [
+              {
+                "name": "Wallenbergare potatispuré, rårörda lingon, gröna ärtor & brynt smör",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Pasta tortiglioni tomatsås & burrata",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Gravad lax dillstuvad potatis, hovmästarsås & citron",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Rotsellerisoppa bakat ägg & jordärtskockschips",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              }
+            ],
+            "5": [
+              {
+                "name": "Wallenbergare potatispuré, rårörda lingon, gröna ärtor & brynt smör",
+                "price": 185,
+                "tags": [
+                  "kött"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Pasta tortiglioni tomatsås & burrata",
+                "price": 185,
+                "tags": [
+                  "veg"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Gravad lax dillstuvad potatis, hovmästarsås & citron",
+                "price": 185,
+                "tags": [
+                  "fisk"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Rotsellerisoppa bakat ägg & jordärtskockschips",
+                "price": 185,
+                "tags": [
+                  "soppa"
+                ],
+                "price_to": null
+              },
+              {
+                "name": "Steak minute pommes frites och bearnaisesås",
+                "price": 245,
+                "tags": [],
+                "price_to": null
+              }
+            ]
+          },
+          "notes": "Ink sallad, hembakat bröd, kaffe och hembakad kaka",
+          "extras": []
+        }
+      ]
     },
     {
       "id": "ronneberga",
@@ -841,7 +1149,7 @@
       "url": "https://ronneberga.se/restaurang/lunchmeny/",
       "address": "Rönnebergavägen 1",
       "lunch_hours": "11:30-13:00",
-      "last_success": "2026-12-18T11:23:45Z",
+      "last_success": "2026-12-18T12:30:40Z",
       "error": null,
       "weeks": [
         {
@@ -1046,7 +1354,7 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2026-12-18T11:23:45Z",
+      "last_success": "2026-12-18T12:30:40Z",
       "error": null,
       "weeks": [
         {
