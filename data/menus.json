@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:23:33Z",
+  "generated_at": "2026-12-18T07:47:33Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -7,7 +7,7 @@
       "url": "https://www.nordrest.se/restaurang/pocket-lidingo/",
       "address": "Lidingö stadshus, Stockholmsvägen 50",
       "lunch_hours": "10:30-14:00",
-      "last_success": "2026-12-17T11:23:33Z",
+      "last_success": "2026-12-18T07:47:33Z",
       "error": null,
       "weeks": [
         {
@@ -246,14 +246,14 @@
                 "price_to": null
               },
               {
-                "name": "Lasagne, parmesankräm, vitlöksbröd, babyspenat (Gluten, Laktos, Ägg)",
-                "price": 135,
+                "name": "Idag bjuder vi på Pockets äppelpaj & vaniljsås (Gluten, Laktos)",
+                "price": null,
                 "tags": [],
                 "price_to": null
               },
               {
-                "name": "Idag bjuder vi på Pockets äppelpaj & vaniljsås (Gluten, Laktos)",
-                "price": null,
+                "name": "Tagliatelle med köttfärssås, (paprika, morot,lök, selleri), toppad parmesanbeachamel, soltorkade tomater & ruccola, vitlöksbröd (Gluten, Laktos, Selleri, Nötkött)",
+                "price": 135,
                 "tags": [],
                 "price_to": null
               }
@@ -457,7 +457,7 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2026-12-17T11:23:33Z",
+      "last_success": "2026-12-18T07:47:33Z",
       "error": null,
       "weeks": [
         {
@@ -831,7 +831,7 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2026-12-17T11:23:33Z",
+      "last_success": "2026-12-18T07:47:33Z",
       "error": null,
       "weeks": []
     },
@@ -841,7 +841,7 @@
       "url": "https://ronneberga.se/restaurang/lunchmeny/",
       "address": "Rönnebergavägen 1",
       "lunch_hours": "11:30-13:00",
-      "last_success": "2026-12-17T11:23:33Z",
+      "last_success": "2026-12-18T07:47:33Z",
       "error": null,
       "weeks": [
         {
@@ -1046,7 +1046,7 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2026-12-17T11:23:33Z",
+      "last_success": "2026-12-18T07:47:33Z",
       "error": null,
       "weeks": [
         {
