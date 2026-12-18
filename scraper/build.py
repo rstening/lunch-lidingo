@@ -92,6 +92,7 @@ header p { margin: 0; color: var(--text-2); }
   .restaurang li { grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: 8px; }
 }
 .notis, .info, .tom { margin: 16px 0 0; font-size: 1rem; color: var(--text-2); }
+.tom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 footer { margin: 96px 0 0; font-size: 14px; color: var(--text-2); }
 footer p { margin: 0 0 4px; }
 .upphov { color: var(--disabled); }
@@ -263,6 +264,12 @@ def _dish_html(d: dict) -> str:
     return "".join(parts)
 
 
+def _fetch_failed_html(r: dict) -> str:
+    """The notice shown when there is no menu to show, linking to the source."""
+    url = escape(r["url"], quote=True)
+    return f'Kunde inte hämta menyn, <a href="{url}">se restaurangens sida</a>.'
+
+
 def _card_html(r: dict, week: Optional[dict], notice: Optional[str],
                day: int, now: datetime) -> str:
     out = ['<article class="restaurang">']
@@ -272,12 +279,12 @@ def _card_html(r: dict, week: Optional[dict], notice: Optional[str],
         out.append(f'<span class="tider">Lunch {escape(r["lunch_hours"])}</span>')
     out.append("</div>")
     if _is_stale(r, now):
-        out.append('<p class="tom">Kunde inte hämta menyn, se restaurangens sida.</p>')
+        out.append(f'<p class="tom">{_fetch_failed_html(r)}</p>')
         out.append("</article>")
         return "\n".join(out)
     if week is None:
-        text = notice or "Kunde inte hämta menyn, se restaurangens sida."
-        out.append(f'<p class="tom">{escape(text)}</p>')
+        text = escape(notice) if notice else _fetch_failed_html(r)
+        out.append(f'<p class="tom">{text}</p>')
         out.append("</article>")
         return "\n".join(out)
     dishes = (week.get("days") or {}).get(str(day)) or []
