@@ -92,7 +92,7 @@ header p { margin: 0; color: var(--text-2); }
   .restaurang li { grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: 8px; }
 }
 .notis, .info, .tom { margin: 16px 0 0; font-size: 1rem; color: var(--text-2); }
-.tom a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.tom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 footer { margin: 96px 0 0; font-size: 14px; color: var(--text-2); }
 footer p { margin: 0 0 4px; }
 .upphov { color: var(--disabled); }

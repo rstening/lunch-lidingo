@@ -334,8 +334,8 @@ def test_fetch_failure_link_escapes_the_url():
         in render(data, date(2026, 9, 25))
 
 
-def test_link_in_a_notice_is_underlined_and_uses_the_text_colour():
-    assert ".tom a { color: var(--text); text-decoration: underline;" in CSS
+def test_link_in_a_notice_is_underlined_and_keeps_the_notice_colour():
+    assert ".tom a { color: inherit; text-decoration: underline;" in CSS
 
 
 def test_notice_for_a_recent_fetch_error_is_a_full_sentence():
