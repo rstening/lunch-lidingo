@@ -31,7 +31,8 @@ Notiserna på sidan betyder:
   hann inte spara den här veckans meny.
 - "Ingen meny är upplagd för den här dagen än.": veckans meny finns, men inte för just den dagen.
 - "Kunde inte hämta menyn, se restaurangens sida.": hämtningen har inte
-  fungerat på mer än 7 dagar, eller aldrig.
+  fungerat på mer än 7 dagar, eller aldrig. Orden "se restaurangens sida" är
+  en länk till restaurangens egen sida.
 - "Senast hämtad 23 september.": senaste hämtningen misslyckades, men menyn
   från det datumet visas.
 

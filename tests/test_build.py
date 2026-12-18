@@ -310,10 +310,32 @@ def test_footer_has_copyright_under_update_time():
 
 def test_every_notice_ends_with_a_period():
     html = render(DATA, date(2026, 9, 25)) + render(DATA, date(2026, 9, 26))
-    notices = re.findall(r'<p class="(?:notis|tom)">([^<]+)</p>', html)
+    notices = [re.sub(r"<[^>]+>", "", n)
+               for n in re.findall(r'<p class="(?:notis|tom)">(.*?)</p>', html)]
     assert notices
+    assert any(n.startswith("Kunde inte hämta menyn") for n in notices)
     for text in notices:
         assert text.endswith("."), text
+
+
+def test_fetch_failure_notice_links_to_the_restaurant():
+    html = render(DATA, date(2026, 9, 25))
+    # Beta: last success is more than 7 days old. Gamma: never fetched.
+    for url in ("https://b.example", "https://c.example"):
+        assert (f'<p class="tom">Kunde inte hämta menyn, '
+                f'<a href="{url}">se restaurangens sida</a>.</p>') in html
+
+
+def test_fetch_failure_link_escapes_the_url():
+    data = {"generated_at": "2026-09-25T07:02:11Z", "restaurants": [
+        {"id": "z", "name": "Zeta", "url": 'https://z.example/?a=1&b="2"', "address": "",
+         "last_success": None, "error": "HTTPError: 500", "weeks": []}]}
+    assert 'href="https://z.example/?a=1&amp;b=&quot;2&quot;">se restaurangens sida</a>' \
+        in render(data, date(2026, 9, 25))
+
+
+def test_link_in_a_notice_is_underlined_and_uses_the_text_colour():
+    assert ".tom a { color: var(--text); text-decoration: underline;" in CSS
 
 
 def test_notice_for_a_recent_fetch_error_is_a_full_sentence():
