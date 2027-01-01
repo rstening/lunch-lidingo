@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:23:32Z",
+  "generated_at": "2027-01-01T11:23:31Z",
   "restaurants": [
     {
       "id": "pocket",
@@ -7,7 +7,7 @@
       "url": "https://www.nordrest.se/restaurang/pocket-lidingo/",
       "address": "Lidingö stadshus, Stockholmsvägen 50",
       "lunch_hours": "10:30-14:00",
-      "last_success": "2027-01-01T09:23:32Z",
+      "last_success": "2027-01-01T11:23:31Z",
       "error": null,
       "weeks": [
         {
@@ -203,7 +203,7 @@
       "url": "https://www.lidingosaluhall.com/",
       "address": "Pyrolavägen 7",
       "lunch_hours": "10:00-14:00",
-      "last_success": "2027-01-01T09:23:32Z",
+      "last_success": "2027-01-01T11:23:31Z",
       "error": null,
       "weeks": [
         {
@@ -478,7 +478,7 @@
       "url": "https://firren.org/bistro/",
       "address": "Friggavägen 18",
       "lunch_hours": "11:00-14:00",
-      "last_success": "2027-01-01T09:23:32Z",
+      "last_success": "2027-01-01T11:23:31Z",
       "error": null,
       "weeks": []
     },
@@ -488,7 +488,7 @@
       "url": "https://bibliothek.nu/menyer",
       "address": "Lejonstigen 5",
       "lunch_hours": "11:30-14:30",
-      "last_success": "2027-01-01T09:23:32Z",
+      "last_success": "2027-01-01T11:23:31Z",
       "error": null,
       "weeks": [
         {
@@ -1028,7 +1028,7 @@
       "url": "https://brasseriejernet.se/",
       "address": "Stockholmsvägen 56",
       "lunch_hours": "10:30-14:30",
-      "last_success": "2027-01-01T09:23:32Z",
+      "last_success": "2027-01-01T11:23:31Z",
       "error": null,
       "weeks": [
         {
